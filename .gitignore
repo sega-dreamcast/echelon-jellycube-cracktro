@@ -1,0 +1,22 @@
+# Build outputs
+*.o
+*.elf
+src/jellycube.bin
+src/Jellylink
+src/Jellylink.exe
+src/INTRO.BIN
+src/jellycube_disc.bin
+src/jellycube_disc.bin.lzo
+
+# Exit program given with GINEXIT=..., not part of this project
+GINEXIT.BIN
+GinExit.bin
+
+# Python
+__pycache__/
+
+# Selfboot disc: only IP.BIN is versioned, the rest is generated or copied
+.package/
+*.cdi
+cd_root/00*.BIN
+cd_root/LICENSE*
